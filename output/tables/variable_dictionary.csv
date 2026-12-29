@@ -1,0 +1,42 @@
+Variable,Description,Group,Unit,Frequency,Tcode
+HH_Spot_RV,Realized Volatility of Henry Hub Spot,Target,Variance,Monthly,4
+Basis_Spread,Henry Hub Basis Spread (computed with spliced futures),Energy,USD/MMBtu,Monthly,2
+Gas_Rig_Count,Natural Gas Rotary Rig Count,Energy,Count,Monthly,5
+NG_Production,Natural Gas Marketed Production,Energy,MMcf,Monthly,5
+Storage_Dev,Natural Gas Storage Deviation (computed from spliced history),Energy,Bcf,Weekly,1
+Brent_Price,Brent Crude Oil Spot Price,Financial,USD/barrel,Daily (Business),5
+Dollar_Index,ICE U.S. Dollar Index,Financial,Index,Daily (Business),5
+EURUSD,U.S. Dollars to Euro Exchange Rate (spliced with DEM),Financial,USD/EUR,Daily (Business),5
+Gold_Price,Gold Futures (spliced with XAU index),Financial,USD/troy oz,Daily (Business),5
+WTI_Price,WTI Crude Oil Spot Price,Financial,USD/barrel,Daily (Business),5
+EMV,Equity Market Volatility Tracker,Volatility,Index,Monthly,5
+OVX,CBOE Crude Oil Volatility Index (backcasted via WTI RV),Volatility,% p.a.,Daily (Business),4
+Brent_RV,Realized Volatility of Brent,Volatility,Variance,Monthly,4
+WTI_RV,Realized Volatility of WTI,Volatility,Variance,Monthly,4
+VIX,CBOE Volatility Index,Volatility,% p.a.,Daily (Business),4
+FEDFUNDS,Effective Federal Funds Rate,Macro,%,Monthly,2
+INDPRO,Industrial Production Index,Macro,Index,Monthly,5
+M2REAL,Real M2 Money Stock,Macro,Billion USD,Monthly,5
+PAYEMS,Total Nonfarm Employees,Macro,Thousands,Monthly,5
+RPI,Real Personal Income,Macro,Billion USD,Monthly,5
+CPU,Climate Policy Uncertainty Index,Uncertainty,Index,Monthly,5
+EPU,U.S. Economic Policy Uncertainty,Uncertainty,Index,Monthly,5
+GEPU,Global Economic Policy Uncertainty,Uncertainty,Index,Monthly,5
+GPR,Geopolitical Risk Index,Uncertainty,Index,Monthly,5
+Kilian_Index,Index of Global Real Economic Activity,Uncertainty,Index,Monthly,1
+January_dummy,January Dummy,Behavioral,Binary,Monthly,1
+SAD,Seasonal Affective Disorder,Behavioral,Hours,Monthly,1
+CDD_anomaly,Cooling Degree Days Anomaly,Weather,°F-days,Daily (Calendar),1
+CDD_national,National Cooling Degree Days,Weather,°F-days,Daily (Calendar),1
+Disaster_anomaly,FEMA Disaster Declarations Anomaly,Weather,Count,Daily (Calendar),1
+Disaster_count,FEMA Disaster Declarations (Total),Weather,Count,Daily (Calendar),1
+HDD_anomaly,Heating Degree Days Anomaly,Weather,°F-days,Daily (Calendar),1
+HDD_national,National Heating Degree Days,Weather,°F-days,Daily (Calendar),1
+Humidity_anomaly,Relative Humidity Anomaly,Weather,%,Daily (Calendar),1
+Humidity_national,National Relative Humidity,Weather,%,Daily (Calendar),1
+Precip_anomaly,Precipitation Anomaly,Weather,mm,Daily (Calendar),1
+Precip_national,National Precipitation,Weather,mm,Daily (Calendar),1
+Solar_anomaly,Shortwave Radiation Anomaly,Weather,MJ/m²,Daily (Calendar),1
+Solar_national,National Shortwave Radiation,Weather,MJ/m²,Daily (Calendar),1
+Wind_anomaly,Wind Speed Anomaly,Weather,km/h,Daily (Calendar),1
+Wind_national,National Wind Speed,Weather,km/h,Daily (Calendar),1

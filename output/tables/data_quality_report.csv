@@ -1,0 +1,38 @@
+Series,Observations,Duplicates,Out of Bounds,Initial NaNs,Residual NaNs,Imputation Method
+Gas_Rig_Count,341,0,0,0,0,None
+HH_Spot,7301,0,0,263,0,ffill (max_gap=10)
+NG_Futures,7222,0,0,269,0,ffill (max_gap=5)
+NG_Futures_NGF,6350,0,0,239,0,ffill (max_gap=5)
+NG_Production,341,0,0,0,0,None
+NG_Storage_v1,835,0,0,0,0,None
+NG_Storage_v2,783,0,0,0,0,None
+Brent_Price,7414,0,0,211,0,ffill (max_gap=5)
+DEMUSD,631,0,0,27,0,ffill (max_gap=5)
+Dollar_Index,7414,0,0,209,0,ffill (max_gap=5)
+EURUSD,6782,0,0,262,0,ffill (max_gap=5)
+Gold_Price,6350,0,0,245,0,ffill (max_gap=5)
+WTI_Price,7414,0,0,279,0,ffill (max_gap=5)
+NG_Futures_C2,7414,0,0,462,187,ffill (max_gap=5)
+TB3MS,341,0,0,0,0,None
+XAU,7414,0,0,263,0,ffill (max_gap=5)
+EMV,341,0,0,0,0,None
+OVX,4604,0,1,161,0,ffill (max_gap=5)
+VIX,7414,0,0,244,0,ffill (max_gap=5)
+FEDFUNDS,341,0,0,0,0,None
+INDPRO,341,0,0,0,0,None
+M2REAL,341,0,0,0,0,None
+PAYEMS,341,0,0,0,0,None
+RPI,341,0,0,0,0,None
+CPU,341,0,0,0,0,None
+EPU,341,0,0,0,0,None
+GEPU,336,0,0,0,0,None
+GPR,341,0,0,0,0,None
+Kilian_Index,341,0,0,0,0,None
+CDD,120850,0,0,0,0,None
+FEMA_Disasters,48238,0,0,0,0,None
+HDD,120850,0,0,0,0,None
+Humidity,120850,0,0,0,0,None
+NG_Consumption,290,0,0,0,0,None
+Precip,120850,0,0,0,0,None
+Solar,120850,0,0,0,0,None
+Wind,120850,0,0,0,0,None

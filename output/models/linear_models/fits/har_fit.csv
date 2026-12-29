@@ -1,0 +1,6 @@
+Feature,Coefficient
+(Intercept),-1.47000394190789
+HH_Spot_RV_log_lag01m,0.62740439233522
+HH_Spot_RV_log_har03m,0.0156347563825046
+HH_Spot_RV_log_har06m,-0.43506631334079
+HH_Spot_RV_log_har12m,0.391744448385246

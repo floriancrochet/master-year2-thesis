@@ -1,0 +1,16 @@
+Feature,Mean_Absolute_SHAP
+HH_Spot_RV_log_lag01m,0.7440139
+HH_Spot_RV_log_lag10m,0.13315223
+HH_Spot_RV_log_lag04m,0.093371935
+HH_Spot_RV_log_lag06m,0.08977643
+HH_Spot_RV_log_lag05m,0.087848894
+HH_Spot_RV_log_lag11m,0.077219345
+HH_Spot_RV_log_lag02m,0.0746928
+HH_Spot_RV_log_har03m,0.06620917
+HH_Spot_RV_log_har06m,0.05418941
+HH_Spot_RV_log_lag03m,0.04980062
+HH_Spot_RV_log_lag09m,0.048861183
+HH_Spot_RV_log_lag12m,0.04869921
+HH_Spot_RV_log_lag07m,0.048101116
+HH_Spot_RV_log_lag08m,0.047445353
+HH_Spot_RV_log_har12m,0.037913047

@@ -1,0 +1,10 @@
+Feature,Mean_Absolute_SHAP
+HH_Spot_RV_log_har03m,0.16757248
+HH_Spot_RV_log_lag01m,0.15272883
+HH_Spot_RV_log_har06m,0.08102491
+HH_Spot_RV_log_har12m,0.06867195
+SAD,0.019104715
+Solar_national_lag09d,0.016024245
+Solar_national_lag26d,0.0029215065
+INDPRO_dlog_lag10m,0.0011240318
+Solar_anomaly_lag09d,0.00011752648

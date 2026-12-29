@@ -1,0 +1,325 @@
+/* ============================================================================
+   Dashboard — Finance Quantitative Dark Theme
+   ============================================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* ── Global Reset & Base ──────────────────────────────────────────────────── */
+
+:root {
+  --fin-navy: #0B1D3A;
+  --fin-slate: #3D4F5F;
+  --fin-gold: #C9A84C;
+  --fin-bg: #060F1E;
+  --fin-card: #0E1E36;
+  --fin-text: #E6EDF3;
+  --fin-text-dim: #8B9DB6;
+  --fin-border: #1A3050;
+  --fin-success: #2ECC71;
+  --fin-danger: #E74C3C;
+  --sidebar-w: 365px;
+  --sidebar-collapsed-w: 0px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--fin-bg);
+  color: var(--fin-text);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ── Sidebar ──────────────────────────────────────────────────────────────── */
+
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: var(--sidebar-w);
+  height: 100vh;
+  background: var(--fin-navy);
+  border-right: 1px solid var(--fin-border);
+  display: flex;
+  flex-direction: column;
+  padding: 1.5rem 1rem;
+  z-index: 100;
+  overflow-y: auto;
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1),
+    opacity 0.25s ease;
+}
+
+.sidebar.collapsed {
+  transform: translateX(calc(-1 * var(--sidebar-w)));
+  opacity: 0;
+  pointer-events: none;
+}
+
+.sidebar-header {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1.2rem;
+  border-bottom: 2px solid var(--fin-gold);
+}
+
+.sidebar-header h3 {
+  color: var(--fin-gold);
+  font-size: 1.05rem;
+  font-weight: 600;
+  margin: 0 0 0.3rem;
+  line-height: 1.3;
+}
+
+.sidebar-header p {
+  color: var(--fin-text-dim);
+  font-size: 0.8rem;
+  margin: 0;
+  line-height: 1.4;
+}
+
+.sidebar-nav {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.nav-link {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  padding: 0.7rem 0.9rem;
+  border-radius: 8px;
+  color: var(--fin-text-dim);
+  text-decoration: none;
+  font-size: 0.92rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border: 1px solid transparent;
+}
+
+.nav-link:hover {
+  background: rgba(201, 168, 76, 0.08);
+  color: var(--fin-text);
+}
+
+.nav-link.active {
+  background: rgba(201, 168, 76, 0.12);
+  color: var(--fin-gold);
+  border-color: rgba(201, 168, 76, 0.25);
+  font-weight: 600;
+}
+
+.nav-icon {
+  font-size: 1.2rem;
+  width: 1.4rem;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.sidebar-footer {
+  margin-top: auto;
+  padding-top: 1rem;
+  border-top: 1px solid var(--fin-border);
+  text-align: center;
+}
+
+.sidebar-footer a {
+  color: var(--fin-text-dim);
+  text-decoration: none;
+  font-size: 0.78rem;
+  transition: color 0.2s;
+}
+
+.sidebar-footer a:hover {
+  color: var(--fin-gold);
+}
+
+/* ── Sidebar Toggle Button ────────────────────────────────────────────────── */
+
+.sidebar-toggle {
+  position: fixed;
+  top: 0.8rem;
+  left: calc(var(--sidebar-w) + 0.6rem);
+  z-index: 200;
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  border: 1px solid var(--fin-border);
+  background: var(--fin-navy);
+  color: var(--fin-gold);
+  font-size: 1.1rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: left 0.3s cubic-bezier(0.4, 0, 0.2, 1),
+    background 0.2s ease;
+}
+
+.sidebar-toggle:hover {
+  background: rgba(201, 168, 76, 0.15);
+}
+
+.sidebar-toggle.collapsed {
+  left: 0.6rem;
+}
+
+/* ── Main Content ─────────────────────────────────────────────────────────── */
+
+.main-content {
+  margin-left: var(--sidebar-w);
+  padding: 3.2rem 2rem 1.5rem;
+  min-height: 100vh;
+  transition: margin-left 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.main-content.sidebar-collapsed {
+  margin-left: 0;
+}
+
+.page-title {
+  color: var(--fin-gold);
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 0 0 0.3rem;
+}
+
+.page-subtitle {
+  color: var(--fin-text-dim);
+  font-size: 0.85rem;
+  margin: 0 0 1.5rem;
+}
+
+/* ── Cards ────────────────────────────────────────────────────────────────── */
+
+.card {
+  background: var(--fin-card);
+  border: 1px solid var(--fin-border);
+  border-radius: 12px;
+  padding: 1.2rem 1.5rem;
+  margin-bottom: 1.2rem;
+  transition: border-color 0.2s;
+}
+
+.card:hover {
+  border-color: rgba(201, 168, 76, 0.3);
+}
+
+.card-title {
+  color: var(--fin-text);
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 0 0 0.8rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.card-title .accent {
+  color: var(--fin-gold);
+}
+
+/* ── Tables ───────────────────────────────────────────────────────────────── */
+
+.dash-table {
+  border: none !important;
+}
+
+.dash-table .dash-cell {
+  background: var(--fin-card) !important;
+  color: var(--fin-text) !important;
+  border-color: var(--fin-border) !important;
+  font-size: 0.82rem;
+}
+
+.dash-table .dash-header {
+  background: var(--fin-navy) !important;
+  color: var(--fin-gold) !important;
+  border-color: var(--fin-border) !important;
+  font-weight: 600;
+  font-size: 0.82rem;
+}
+
+/* ── SHAP Image Viewer ────────────────────────────────────────────────────── */
+
+.shap-image-container {
+  text-align: center;
+  padding: 1rem;
+  overflow: auto;
+  max-height: 75vh;
+}
+
+.shap-image-container img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  cursor: zoom-in;
+  transition: transform 0.3s ease;
+}
+
+.shap-image-container img.zoomed {
+  transform: scale(1.6);
+  cursor: zoom-out;
+}
+
+/* ── Simulator ────────────────────────────────────────────────────────────── */
+
+.sim-prediction-card {
+  background: linear-gradient(135deg, var(--fin-navy) 0%, #132744 100%);
+  border: 2px solid var(--fin-gold);
+  border-radius: 16px;
+  padding: 2rem;
+  text-align: center;
+}
+
+.sim-prediction-value {
+  font-size: 3rem;
+  font-weight: 700;
+  color: var(--fin-gold);
+  line-height: 1;
+  margin: 0.5rem 0;
+}
+
+.sim-prediction-label {
+  color: var(--fin-text-dim);
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+/* ── Utilities ────────────────────────────────────────────────────────────── */
+
+.gold {
+  color: var(--fin-gold);
+}
+
+.dim {
+  color: var(--fin-text-dim);
+}
+
+.row {
+  display: flex;
+  gap: 1.2rem;
+  flex-wrap: wrap;
+}
+
+.col {
+  flex: 1;
+  min-width: 300px;
+}
+
+/* ── Plotly Modebar ───────────────────────────────────────────────────────── */
+
+.modebar-btn {
+  fill: var(--fin-text-dim) !important;
+}
+
+.modebar-btn:hover {
+  fill: var(--fin-gold) !important;
+}

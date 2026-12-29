@@ -1,0 +1,11 @@
+Feature,Mean_Absolute_SHAP
+HH_Spot_RV_log_har03m,0.16302332
+HH_Spot_RV_log_lag01m,0.1370465
+HH_Spot_RV_log_har06m,0.06988259
+HH_Spot_RV_log_har12m,0.06670039
+SAD,0.020783985
+Solar_national_lag01m,0.010035489
+HDD_anomaly_lag03m,0.0035630835
+PAYEMS_dlog_lag10m,0.002714481
+INDPRO_dlog_lag10m,0.0017008022
+HDD_national_lag03m,0.00092946616

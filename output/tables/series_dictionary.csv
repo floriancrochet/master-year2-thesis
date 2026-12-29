@@ -1,0 +1,38 @@
+Series,Description,Group,Unit,Frequency,Primary Source,Primary Code,Missing Method,Missing Max Gap,Source URL
+Gas_Rig_Count,U.S. Natural Gas Rotary Rig Count,Energy,Count,Monthly,EIA (API v2),E_ERTRRG_XR0_NUS_C,,,https://api.eia.gov/v2/natural-gas/enr/drill/data/
+HH_Spot,Henry Hub Natural Gas Spot Price,Energy,USD/MMBtu,Daily (Business),EIA (API v2),RNGWHHD,ffill,10,https://api.eia.gov/v2/natural-gas/pri/fut/data/
+NG_Futures,NYMEX Henry Hub Natural Gas Futures (Nearby Contract),Energy,USD/MMBtu,Daily (Business),EIA (API v2),RNGC1,ffill,5,https://api.eia.gov/v2/natural-gas/pri/fut/data/
+NG_Futures_NGF,NYMEX Henry Hub Natural Gas Futures (Yahoo Finance fallback),Energy,USD/MMBtu,Daily (Business),Yahoo Finance,NG=F,ffill,5,
+NG_Production,U.S. Natural Gas Marketed Production,Energy,MMcf,Monthly,EIA (API v2),N9050US2,,,https://api.eia.gov/v2/natural-gas/prod/sum/data/
+NG_Storage_v1,U.S. Underground Natural Gas Working Storage (Legacy),Energy,Bcf,Weekly,EIA_Excel,NW_EPG0_SAO_R48_BCF,,,https://www.eia.gov/dnav/ng/xls/NG_STOR_WKLY_S2_W.xls
+NG_Storage_v2,U.S. Underground Natural Gas Working Storage (Modern),Energy,Bcf,Weekly,EIA (API v2),NW2_EPG0_SWO_R48_BCF,,,https://api.eia.gov/v2/natural-gas/stor/wkly/data/
+Brent_Price,Brent Crude Oil Spot Price,Financial,USD/barrel,Daily (Business),EIA (API v2),RBRTE,ffill,5,https://api.eia.gov/v2/petroleum/pri/spt/data/
+DEMUSD,Deutsche Mark / U.S. Dollar Exchange Rate (Bundesbank Historical),Financial,USD/DEM,Daily (Business),Bundesbank,BBEX3.D.USD.DEM.AA.AC.000,ffill,5,https://api.statistiken.bundesbank.de/rest/data/BBEX3/D.USD.DEM.AA.AC.000?format=csv
+Dollar_Index,ICE U.S. Dollar Index Futures (USDX),Financial,Index,Daily (Business),Yahoo Finance,DX-Y.NYB,ffill,5,
+EURUSD,U.S. Dollars to Euro Exchange Rate,Financial,USD/EUR,Daily (Business),FRED,DEXUSEU,ffill,5,
+Gold_Price,COMEX Gold Futures (GC=F),Financial,USD/troy oz,Daily (Business),Yahoo Finance,GC=F,ffill,5,
+WTI_Price,WTI Crude Oil Spot Price,Financial,USD/barrel,Daily (Business),EIA (API v2),RWTC,ffill,5,https://api.eia.gov/v2/petroleum/pri/spt/data/
+NG_Futures_C2,"NYMEX Henry Hub Natural Gas Futures (Second Contract, roll adjustment)",Financial,USD/MMBtu,Daily (Business),EIA (API v2),RNGC2,ffill,5,https://api.eia.gov/v2/natural-gas/pri/fut/data/
+TB3MS,"3-Month U.S. Treasury Bill Rate (risk-free rate, portfolio evaluation only)",Financial,% p.a.,Monthly,FRED,TB3MS,,,
+XAU,Philadelphia Gold and Silver Index (XAU Pre-2000),Financial,Index,Daily (Business),Yahoo Finance,^XAU,ffill,5,
+EMV,Equity Market Volatility Tracker (Overall),Volatility,Index,Monthly,FRED,EMVOVERALLEMV,,,
+OVX,CBOE Crude Oil ETF Volatility Index,Volatility,% p.a.,Daily (Business),FRED,OVXCLS,ffill,5,
+VIX,CBOE Volatility Index S&P 500,Volatility,% p.a.,Daily (Business),FRED,VIXCLS,ffill,5,
+FEDFUNDS,Effective Federal Funds Rate,Macro,%,Monthly,FRED-MD,FEDFUNDS,,,
+INDPRO,Industrial Production Index,Macro,Index 2017=100,Monthly,FRED-MD,INDPRO,,,
+M2REAL,Real M2 Money Stock,Macro,Billion USD,Monthly,FRED-MD,M2REAL,,,
+PAYEMS,Total Nonfarm Employees,Macro,Thousands,Monthly,FRED-MD,PAYEMS,,,
+RPI,Real Personal Income,Macro,Billion USD,Monthly,FRED-MD,RPI,,,
+CPU,Climate Policy Uncertainty Index (Gavriilidis et al. 2026),Uncertainty,Index,Monthly,GitHub,cpu_index_narrow,,,https://github.com/dkaenzig/Climate-Policy-Uncertainty-Index
+EPU,U.S. Economic Policy Uncertainty Index (Baker et al. 2016),Uncertainty,Index,Monthly,Policy Uncertainty,EPU,,,https://www.policyuncertainty.com/media/US_Policy_Uncertainty_Data.xlsx
+GEPU,Global Economic Policy Uncertainty Index (Davis 2016),Uncertainty,Index,Monthly,Policy Uncertainty,GEPU_current,,,https://www.policyuncertainty.com/media/Global_Policy_Uncertainty_Data.xlsx
+GPR,Geopolitical Risk Index (Caldara & Iacoviello 2022),Uncertainty,Index,Monthly,Policy Uncertainty,GPR,,,https://www.matteoiacoviello.com/gpr_files/data_gpr_export.xls
+Kilian_Index,Index of Global Real Economic Activity (Kilian 2009),Uncertainty,Index,Monthly,Lutz Kilian,KILIAN,,,
+CDD,Cooling Degree Days (SEDS Weighted National Aggregate),Weather,°F-days,Daily (Calendar),NOAA (CDO),CDD,,,https://www.ncei.noaa.gov/cdo-web/api/v2/data
+FEMA_Disasters,FEMA Natural Disaster Declarations (Total),Weather,Count,Daily (Calendar),OpenFEMA,DisasterDeclarationsSummaries-v2,,,https://www.fema.gov/api/open/v2/DisasterDeclarationsSummaries.csv
+HDD,Heating Degree Days (SEDS Weighted National Aggregate),Weather,°F-days,Daily (Calendar),NOAA (CDO),HDD,,,https://www.ncei.noaa.gov/cdo-web/api/v2/data
+Humidity,Relative Humidity Mean 2m (SEDS Weighted National Aggregate),Weather,%,Daily (Calendar),Open-Meteo,humidity,,,https://archive-api.open-meteo.com/v1/archive
+NG_Consumption,EIA SEDS Residential Natural Gas Consumption (State Level Weight Base),Weather,Million cubic feet,annually,EIA_SEDS,NGRCP,,,https://www.eia.gov/state/seds/sep_use/total/csv/use_all_phy.csv
+Precip,Precipitation Sum (SEDS Weighted National Aggregate),Weather,mm,Daily (Calendar),Open-Meteo,precip,,,https://archive-api.open-meteo.com/v1/archive
+Solar,Shortwave Radiation Sum (SEDS Weighted National Aggregate),Weather,MJ/m²,Daily (Calendar),Open-Meteo,solar,,,https://archive-api.open-meteo.com/v1/archive
+Wind,Wind Speed Max 10m (SEDS Weighted National Aggregate),Weather,km/h,Daily (Calendar),Open-Meteo,wind,,,https://archive-api.open-meteo.com/v1/archive

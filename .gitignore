@@ -1,0 +1,34 @@
+# Secrets
+.env
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# R
+.Rhistory
+.RData
+.RDataTmp
+.Ruserdata
+.Renviron
+.Rproj.user/
+
+# Pipeline artifacts
+.cache.sqlite
+pipeline.log
+
+# LaTeX build files
+*.aux
+*.bcf
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+
+# OS and editors
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/

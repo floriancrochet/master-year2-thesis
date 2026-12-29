@@ -1,0 +1,5 @@
+Feature,Mean_Absolute_SHAP
+HH_Spot_RV_log_har03m,0.14704241
+HH_Spot_RV_log_lag01m,0.1439743
+HH_Spot_RV_log_har06m,0.088525295
+HH_Spot_RV_log_har12m,0.075587355
